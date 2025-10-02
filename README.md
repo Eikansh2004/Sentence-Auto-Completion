@@ -1,14 +1,8 @@
-# Sentence-Auto-Completion-Using-LSTM-Deep-Learning
+# Sentence-Auto-Completion-Using-LSTM
 
 # Dataset Link:
 
 https://www.kaggle.com/datasets/noorsaeed/holmes
-
-In this blog post, we will explore the implementation of a Sentence Auto-Completion system using LSTM (Long Short-Term Memory) deep learning architecture. The goal of this project is to build a model capable of predicting the completion of a given input sentence, based on the patterns and context learned from a dataset, specifically the "holmes.txt" data containing texts from Sherlock Holmes stories.
-
-# Introduction
-
-Sentence auto-completion systems have gained significant attention in recent years due to their wide range of applications in natural language processing (NLP), including text generation, predictive typing, and grammar correction. The LSTM architecture, a type of recurrent neural network (RNN), is well-suited for sequence prediction tasks like auto-completion, thanks to its ability to capture long-range dependencies in sequential data.
 
 
 # Project Overview
